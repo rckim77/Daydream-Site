@@ -7,11 +7,17 @@ This policy explains how Daydream handles your information when you explore citi
 
 ## On your device
 
-Daydream stores your saved cities and app preferences in local iOS app storage. I don’t operate a Wishlist account or a server that receives your saved list. Opening a saved city still requests its place information from Google.
+Daydream stores your Wishlist, trip plans, visited countries, and app preferences on your device. I don’t operate a Wishlist account or a server that receives your saved list. Opening a saved city still requests its place information from Google.
 
 You can remove saved cities in Wishlist. Deleting the app removes its local app data. Apple device backups may include app data according to your backup settings; see [Apple’s iCloud Backup information](https://support.apple.com/en-us/108770).
 
 On supported devices, Daydream generates city summaries using Apple’s on-device Foundation Models language model. Daydream does not send those prompts to an AI server operated by me.
+
+## Optional iCloud sync
+
+In versions that offer iCloud sync, you can turn it on in Profile. It’s off by default. If you enable it, Daydream uses Apple’s CloudKit service to sync your saved cities and place bookmarks, trip plans (including saved flight and booking details and notes), and visited countries (including years and notes). Apple stores this information in a private database tied to your iCloud account. You don’t need a separate Daydream account.
+
+Turning off sync keeps your device copy and the data already stored in iCloud. If you clear a collection in Profile while sync is on, its deletion is synced the next time Daydream connects successfully. If you’ve used sync and clear data while sync is off, those deletions can sync when you turn it back on. Deleting the app removes its device copy and leaves the copy already stored in iCloud.
 
 ## Google Maps and Places
 
@@ -58,8 +64,7 @@ Links to the App Store, Google Maps, reviews, or other websites may open service
 ## Your choices
 
 - **Location:** change the app’s permission in iOS Settings, or use search and shuffle instead.
-- **Wishlist:** remove saved cities in the app. Apple’s backup settings control whether app data is included in device backups.
-- **Cached place data:** use the app’s “Clear cached data” control. This is separate from removing saved cities in Wishlist.
+- **Saved travel data:** use Manage your data in Profile to clear Wishlist, Trips, or Countries. Use the iCloud sync switch in Profile to control syncing. Apple’s backup settings separately control whether app data is included in device backups.
 - **Support information:** email me with a privacy question or a request concerning information you have sent me.
 
 Daydream is a general-audience travel discovery app and is not designed specifically for children. If you have a concern about a child’s information, please contact me.
