@@ -19,9 +19,11 @@ In versions that offer iCloud sync, you can turn it on in Profile. It’s off by
 
 Turning off sync keeps your device copy and the data already stored in iCloud. If you clear a collection in Profile while sync is on, its deletion is synced the next time Daydream connects successfully. If you’ve used sync and clear data while sync is off, those deletions can sync when you turn it back on. Deleting the app removes its device copy and leaves the copy already stored in iCloud.
 
-## Email Forwarding (invite-only beta)
+<a id="email-forwarding-invite-only-beta"></a>
 
-Email Forwarding is optional. You don’t need a forwarding account to create trips manually. If you join the beta, Daydream uses an account identifier from Sign in with Apple to associate you with a dedicated forwarding address and inbox. Signing in does not give Daydream access to your mailbox or verify the sender of an email. Daydream does not request your name or contact email from Sign in with Apple for this feature.
+## Email Forwarding (invite-only)
+
+Email Forwarding is optional. You don’t need a forwarding account to create trips manually. If you opt in, Daydream uses an account identifier from Sign in with Apple to associate you with a dedicated forwarding address and inbox. Signing in does not give Daydream access to your mailbox or verify the sender of an email. Daydream does not request your name or contact email from Sign in with Apple for this feature. When automatic Apple authorization revocation is available, Daydream securely stores an encrypted Sign in with Apple refresh token solely to revoke Apple authorization when you delete your forwarding account. The token is deleted with the account.
 
 [Resend](https://resend.com/security/gdpr/) receives the messages you choose to forward. Its copy can include sender and recipient addresses, the subject, message contents, and any included attachments. Resend retains received emails for 30 days under the plan Daydream uses; individual received emails cannot be deleted before that window ends.
 
@@ -29,12 +31,14 @@ Daydream’s backend, hosted on Cloudflare, reads eligible forwards to extract f
 
 If you enable notifications on a device, Daydream stores its Apple push token and uses Apple Push Notification service to send processing results. You can turn notifications off in iOS Settings. Daydream does not use forwarding data for advertising or tracking.
 
-To remove the forwarding account, open **Email Forwarding → Settings → Delete forwarding account**. This turns off the forwarding address and removes Daydream’s forwarding inbox, account-linked receipts, active sessions and push registrations. It does not remove saved trips, copies in your own mailbox, or copies held by Resend until its retention window ends. You can separately [stop using Sign in with Apple for Daydream](https://support.apple.com/en-us/102571) in your Apple Account settings.
+To remove the forwarding account, open **Email Forwarding → Settings → Delete forwarding account**. This turns off the forwarding address and removes Daydream’s forwarding inbox, account-linked receipts, active sessions and push registrations. It does not remove saved trips, copies in your own mailbox, or copies held by Resend until its retention window ends. Daydream attempts to revoke its Sign in with Apple authorization during account deletion. If automatic revocation is unavailable, you can [stop using Sign in with Apple for Daydream](https://support.apple.com/en-us/102571) in your Apple Account settings.
 
-### Email Forwarding Beta Terms
+<a id="email-forwarding-beta-terms"></a>
+
+### Email Forwarding Terms
 
 - Forward only flight confirmations you’re authorized to share. Do not send passwords, payment card information, identity documents, or unrelated email.
-- Keep your forwarding address private. Access is invite-only; availability and processing limits can change during the beta.
+- Keep your forwarding address private. Access is invite-only; availability and processing limits can change.
 - Daydream may not recognize every itinerary. Check imported flight details against your airline confirmation before saving or relying on them. Forwarding creates only new trips and does not update existing bookings.
 
 ## Google Maps and Places
