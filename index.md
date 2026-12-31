@@ -27,7 +27,7 @@ Email Forwarding is optional. You don’t need a forwarding account to create tr
 
 [Resend](https://resend.com/security/gdpr/) receives the messages you choose to forward. Its copy can include sender and recipient addresses, the subject, message contents, and any included attachments. Resend retains received emails for 30 days under the plan Daydream uses; individual received emails cannot be deleted before that window ends.
 
-Daydream’s backend, hosted on Cloudflare, reads eligible forwards to extract flight information, such as flight numbers, airports, dates and times. It stores parsed previews for up to seven days, not the original email, its sender, subject, attachments, or booking reference. Daydream keeps account-linked receipt and quota records for the current and previous UTC calendar months to run the inbox, prevent duplicate processing and enforce usage limits. Daydream only saves a new trip after you review and confirm it. Saved trips use the app’s existing iCloud sync, separate from the forwarding account.
+Daydream’s backend, hosted on Cloudflare, reads eligible forwards to extract flight information, such as flight numbers, airports, dates and times. It stores parsed previews for up to seven days, not the original email, its sender, subject, attachments, or booking reference. Daydream keeps account-linked receipt and quota records for the current and previous UTC calendar months to run the inbox, prevent duplicate processing and enforce usage limits. Daydream saves imported flight details only after you review and confirm them. You can create a new trip; in version 5.16 or later, you can also add the flights to an eligible upcoming trip in the same city. Saved trips use the app’s existing iCloud sync, separate from the forwarding account.
 
 If you enable notifications on a device, Daydream stores its Apple push token and uses Apple Push Notification service to send processing results. You can turn notifications off in iOS Settings. Daydream does not use forwarding data for advertising or tracking.
 
@@ -39,7 +39,7 @@ To remove the forwarding account, open **Email Forwarding → Settings → Delet
 
 - Forward only flight confirmations you’re authorized to share. Do not send passwords, payment card information, identity documents, or unrelated email.
 - Keep your forwarding address private. Access is invite-only; availability and processing limits can change.
-- Daydream may not recognize every itinerary. Check imported flight details against your airline confirmation before saving or relying on them. Forwarding creates only new trips and does not update existing bookings.
+- Daydream may not recognize every itinerary. Check imported flight details against your airline confirmation before saving or relying on them. Importing flights changes only your trip in Daydream. It does not change your airline booking.
 
 ## Google Maps and Places
 
@@ -53,6 +53,9 @@ The Google SDK privacy manifests included in the current app declare these data 
 | --- | --- | --- |
 | Device ID | Analytics and app functionality | Yes |
 | Other data types | Analytics | Yes |
+| Precise location | Analytics and app functionality | No |
+| Coarse location | Analytics and app functionality | No |
+| Search history | Analytics | No |
 | Crash data | Analytics | No |
 | Performance data | Analytics | No |
 | Product interaction | Analytics | No |
@@ -61,7 +64,7 @@ These SDK declarations do not identify the data as used for tracking. Daydream d
 
 Google uses service data to operate, support, secure, and improve its products. Google’s [Maps Platform data collection and retention information](https://developers.google.com/maps/security/compliance/security-compliance) explains that requests are logged and that retention varies. I don’t set Google’s retention periods or control deletion of its service logs. Clearing app data does not delete information already received by Google.
 
-When you use Google Maps features and content in Daydream, the [Google Maps End User Additional Terms of Service](https://maps.google.com/help/terms_maps/) and [Google Privacy Policy](https://policies.google.com/privacy) apply. You can also read [Google’s guidance on SDK privacy disclosures](https://developers.google.com/maps/documentation/ios-sdk/apple-privacy-policy).
+When you use Google Maps features and content in Daydream, the [Google Maps End User Additional Terms of Service](https://maps.google.com/help/terms_maps/) and [Google Privacy Policy](https://policies.google.com/privacy) apply. You can also read [Google’s Maps SDK privacy disclosure guidance](https://developers.google.com/maps/documentation/ios-sdk/apple-privacy-policy) and [Places SDK privacy disclosure guidance](https://developers.google.com/maps/documentation/places/ios-sdk/apple-privacy-policy).
 
 ## Location is optional
 
